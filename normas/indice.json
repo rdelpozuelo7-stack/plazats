@@ -1,0 +1,268 @@
+{
+ "fuente": "Agencia Estatal Boletín Oficial del Estado",
+ "descargado": "2026-12-02",
+ "normas": [
+  {
+   "id": "BOE-A-1978-31229",
+   "titulo": "Constitución Española",
+   "corto": "Constitución Española",
+   "temas": [
+    "G1",
+    "G2"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-04",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+   "articulos": 184
+  },
+  {
+   "id": "BOE-A-1983-6317",
+   "titulo": "Ley Orgánica 3/1983, de 25 de febrero, de Estatuto de Autonomía de la Comunidad de Madrid",
+   "corto": "Estatuto de Autonomía de la Comunidad de Madrid",
+   "temas": [
+    "G3",
+    "G4",
+    "G5"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-18",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1983-6317",
+   "articulos": 74
+  },
+  {
+   "id": "BOE-A-2013-12887",
+   "titulo": "Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno",
+   "corto": "Ley 19/2013, de transparencia",
+   "temas": [
+    "G6"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-01-02",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887",
+   "articulos": 58
+  },
+  {
+   "id": "BOE-A-2019-10102",
+   "titulo": "Ley 10/2019, de 10 de abril, de Transparencia y de Participación de la Comunidad de Madrid",
+   "corto": "Ley 10/2019, de transparencia de la Comunidad de Madrid",
+   "temas": [
+    "G6"
+   ],
+   "ambito": "Autonómico",
+   "fechaActualizacion": "2025-12-20",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-10102",
+   "articulos": 107
+  },
+  {
+   "id": "BOE-A-2015-10565",
+   "titulo": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+   "corto": "Ley 39/2015, de procedimiento administrativo común",
+   "temas": [
+    "G11"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-19",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+   "articulos": 156
+  },
+  {
+   "id": "BOE-A-2015-10566",
+   "titulo": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+   "corto": "Ley 40/2015, de régimen jurídico del sector público",
+   "temas": [
+    "G11"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-12-01",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+   "articulos": 219
+  },
+  {
+   "id": "BOE-A-2015-11719",
+   "titulo": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "corto": "TREBEP (Estatuto Básico del Empleado Público)",
+   "temas": [
+    "G14"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-25",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719",
+   "articulos": 136
+  },
+  {
+   "id": "BOE-A-1986-23734",
+   "titulo": "Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid",
+   "corto": "Ley 1/1986, de la Función Pública de la Comunidad de Madrid",
+   "temas": [
+    "G14"
+   ],
+   "ambito": "Autonómico",
+   "fechaActualizacion": "2026-02-12",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-23734",
+   "articulos": 130
+  },
+  {
+   "id": "BOE-A-2007-6115",
+   "titulo": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres",
+   "corto": "Ley Orgánica 3/2007, de igualdad",
+   "temas": [
+    "G16",
+    "E36"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-27",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115",
+   "articulos": 131
+  },
+  {
+   "id": "BOE-A-2023-13538",
+   "titulo": "Ley 12/2022, de 21 de diciembre, de Servicios Sociales de la Comunidad de Madrid",
+   "corto": "Ley 12/2022, de Servicios Sociales de la Comunidad de Madrid",
+   "temas": [
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8",
+    "E9",
+    "E10"
+   ],
+   "ambito": "Autonómico",
+   "fechaActualizacion": "2025-12-20",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13538",
+   "articulos": 125
+  },
+  {
+   "id": "BOE-A-2006-21990",
+   "titulo": "Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia",
+   "corto": "Ley 39/2006, de dependencia",
+   "temas": [
+    "E21",
+    "E22",
+    "E23"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-11",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990",
+   "articulos": 91
+  },
+  {
+   "id": "BOE-A-2004-21760",
+   "titulo": "Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género",
+   "corto": "Ley Orgánica 1/2004, de violencia de género",
+   "temas": [
+    "E35"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-10-29",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760",
+   "articulos": 106
+  },
+  {
+   "id": "BOE-A-2022-14630",
+   "titulo": "Ley Orgánica 10/2022, de 6 de septiembre, de garantía integral de la libertad sexual",
+   "corto": "Ley Orgánica 10/2022, de libertad sexual",
+   "temas": [
+    "E35"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-09-01",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-14630",
+   "articulos": 92
+  },
+  {
+   "id": "BOE-A-2006-3667",
+   "titulo": "Ley 5/2005, de 20 de diciembre, integral contra la violencia de género de la Comunidad de Madrid",
+   "corto": "Ley 5/2005, contra la violencia de género de la Comunidad de Madrid",
+   "temas": [
+    "E35"
+   ],
+   "ambito": "Autonómico",
+   "fechaActualizacion": "2025-12-18",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-3667",
+   "articulos": 48
+  },
+  {
+   "id": "BOE-A-1996-1069",
+   "titulo": "Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor, de modificación parcial del Código Civil y de la Ley de Enjuiciamiento Civil",
+   "corto": "Ley Orgánica 1/1996, de protección jurídica del menor",
+   "temas": [
+    "E37",
+    "E38",
+    "E39",
+    "E40"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2025-12-18",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-1069",
+   "articulos": 81
+  },
+  {
+   "id": "BOE-A-2021-9347",
+   "titulo": "Ley Orgánica 8/2021, de 4 de junio, de protección integral a la infancia y la adolescencia frente a la violencia",
+   "corto": "Ley Orgánica 8/2021 (LOPIVI)",
+   "temas": [
+    "E37",
+    "E41",
+    "E38"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-27",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347",
+   "articulos": 95
+  },
+  {
+   "id": "BOE-A-2023-14347",
+   "titulo": "Ley 4/2023, de 22 de marzo, de Derechos, Garantías y Protección Integral de la Infancia y la Adolescencia de la Comunidad de Madrid",
+   "corto": "Ley 4/2023, de infancia y adolescencia de la Comunidad de Madrid",
+   "temas": [
+    "E37",
+    "E38",
+    "E39",
+    "E40",
+    "E41"
+   ],
+   "ambito": "Autonómico",
+   "fechaActualizacion": "2025-12-20",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-14347",
+   "articulos": 162
+  },
+  {
+   "id": "BOE-A-2000-641",
+   "titulo": "Ley Orgánica 5/2000, de 12 de enero, reguladora de la responsabilidad penal de los menores",
+   "corto": "Ley Orgánica 5/2000, de responsabilidad penal de los menores",
+   "temas": [
+    "E41",
+    "E42"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-03-05",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-641",
+   "articulos": 78
+  },
+  {
+   "id": "BOE-A-1986-10499",
+   "titulo": "Ley 14/1986, de 25 de abril, General de Sanidad",
+   "corto": "Ley 14/1986, General de Sanidad",
+   "temas": [
+    "E47"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-06",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499",
+   "articulos": 162
+  },
+  {
+   "id": "BOE-A-2002-22188",
+   "titulo": "Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica",
+   "corto": "Ley 41/2002, de autonomía del paciente",
+   "temas": [
+    "E47"
+   ],
+   "ambito": "Estatal",
+   "fechaActualizacion": "2026-11-27",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188",
+   "articulos": 32
+  }
+ ]
+}
